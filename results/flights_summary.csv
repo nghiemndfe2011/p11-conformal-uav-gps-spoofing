@@ -1,0 +1,22 @@
+flight_id,setting,airframe,condition,label_source,status,n_windows,attack_sample_frac
+Live GPS Spoofing and Jamming/Benign Flight,live,S500-live,benign,jump,ok,89.0,0.0
+Live GPS Spoofing and Jamming/GPS Jamming,live,S500-live,gps_jam,fix_sats,ok,79.0,0.013392857142857142
+Live GPS Spoofing and Jamming/GPS Spoofing,live,S500-live,gps_spoof,jump,ok,45.0,0.0
+Simulated - OTU Survey/PX4-H480-SITL/GPS Spoofing,sim,PX4-H480-SITL,gps_spoof,,no_gps,,
+Simulated - OTU Survey/PX4-H480-SITL/Normal,sim,PX4-H480-SITL,benign,groundtruth,ok,554.0,0.0
+Simulated - OTU Survey/PX4-H480-SITL/Ping DoS,sim,PX4-H480-SITL,dos,,,,
+Simulated - OTU Survey/PX4-PLANE-SITL/GPS Spoofing,sim,PX4-PLANE-SITL,gps_spoof,groundtruth,ok,254.0,0.04412659768715764
+Simulated - OTU Survey/PX4-PLANE-SITL/Normal,sim,PX4-PLANE-SITL,benign,groundtruth,ok,404.0,0.0
+Simulated - OTU Survey/PX4-PLANE-SITL/Ping DoS,sim,PX4-PLANE-SITL,dos,,,,
+Simulated - OTU Survey/PX4-QUAD-HITL/GPS Spoofing,sim,PX4-QUAD-HITL,gps_spoof,no_reference,no_reference,,
+Simulated - OTU Survey/PX4-QUAD-HITL/Normal,sim,PX4-QUAD-HITL,benign,,no_gps,,
+Simulated - OTU Survey/PX4-QUAD-HITL/Ping DoS,sim,PX4-QUAD-HITL,dos,,,,
+Simulated - OTU Survey/PX4-QUAD-SITL/GPS Spoofing,sim,PX4-QUAD-SITL,gps_spoof,groundtruth,ok,609.0,0.019256132946452124
+Simulated - OTU Survey/PX4-QUAD-SITL/Normal,sim,PX4-QUAD-SITL,benign,groundtruth,ok,582.0,0.0
+Simulated - OTU Survey/PX4-QUAD-SITL/Ping DoS,sim,PX4-QUAD-SITL,dos,,,,
+Simulated - OTU Survey/PX4-TAIL-SITL/GPS Spoofing,sim,PX4-TAIL-SITL,gps_spoof,groundtruth,ok,195.0,0.056640625
+Simulated - OTU Survey/PX4-TAIL-SITL/Normal,sim,PX4-TAIL-SITL,benign,groundtruth,ok,173.0,0.0
+Simulated - OTU Survey/PX4-TAIL-SITL/Ping DoS,sim,PX4-TAIL-SITL,dos,,,,
+Simulated - OTU Survey/PX4-VTOL-SITL/GPS Spoofing,sim,PX4-VTOL-SITL,gps_spoof,groundtruth,ok,199.0,0.05542813455657492
+Simulated - OTU Survey/PX4-VTOL-SITL/Normal,sim,PX4-VTOL-SITL,benign,groundtruth,ok,165.0,0.0
+Simulated - OTU Survey/PX4-VTOL-SITL/Ping DoS,sim,PX4-VTOL-SITL,dos,,,,

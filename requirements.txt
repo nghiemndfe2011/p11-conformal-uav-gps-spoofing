@@ -1,0 +1,10 @@
+# Versions used for the ablation re-run (03/12/2026); the main runs used Google Colab's
+# defaults at that date. Any recent version of these packages should give the same results
+# up to model randomness.
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib
+pyulog
